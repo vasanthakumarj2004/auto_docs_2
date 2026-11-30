@@ -152,7 +152,6 @@ try {
       Hello <strong>{$name}</strong>, we have received your request to meet the Docsynecx team at the <strong>India International Cargo Show (IICS) 2026</strong>.
     </p>
     <div style=\"background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 16px; margin: 20px 0;\">
-      <p style=\"margin: 4px 0;\"><strong>Location:</strong> {$booth}, Jio World Convention Centre, BKC, Mumbai</p>
       <p style=\"margin: 4px 0;\"><strong>Company:</strong> {$company}</p>
       <p style=\"margin: 4px 0;\"><strong>Mobile/WA:</strong> {$phone}</p>
       <p style=\"margin: 4px 0;\"><strong>Notes/Topic:</strong> {$msg}</p>
@@ -283,10 +282,7 @@ try {
     <div style=\"background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 16px; margin-bottom: 24px;\">
       <div style=\"font-weight: 700; color: #166534; font-size: 14px; margin-bottom: 6px;\">1-Month Pilot Inclusions (IICS 2026 Exclusive):</div>
       <ul style=\"margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.6; color: #166534;\">
-        <li>Up to 250 live enquiries / shipment documents processed at zero platform fee</li>
-        <li>Same-day start & onboarding by core engineering team at Booth Q53</li>
-        <li>RFQ to Booking, Shipment Documents, Live Tracking, Finance Reconciliation</li>
-        <li>Native integrations for CargoWise, TallyPrime, Zoho Books, or custom forwarder TMS</li>
+        <li>Up to 250 live RFQs processed from customer enquiry to booking at zero platform fee.</li>
       </ul>
       <div style=\"margin-top: 10px; font-size: 13px; color: #166534;\"><strong>What to prepare:</strong> Please have 1 sample RFQ email and 1 shipping document ready for the live walkthrough.</div>
     </div>";
@@ -310,7 +306,6 @@ try {
         <table style=\"width: 100%; border-collapse: collapse; font-size: 14px;\">
           <tr style=\"border-bottom: 1px solid #f3f4f6;\"><td style=\"padding: 9px 0; color: #6b7280;\">{$slotLabel}</td><td style=\"padding: 9px 0; font-weight: 600;\">{$day} at {$slot} IST</td></tr>
           {$prevSlotHtml}
-          <tr style=\"border-bottom: 1px solid #f3f4f6;\"><td style=\"padding: 9px 0; color: #6b7280;\">Location</td><td style=\"padding: 9px 0; font-weight: 600;\">{$booth}, Jio World Convention Centre, BKC, Mumbai</td></tr>
           <tr style=\"border-bottom: 1px solid #f3f4f6;\"><td style=\"padding: 9px 0; color: #6b7280;\">Desk Role</td><td style=\"padding: 9px 0; font-weight: 600;\">{$role}</td></tr>
           <tr style=\"border-bottom: 1px solid #f3f4f6;\"><td style=\"padding: 9px 0; color: #6b7280;\">Current System</td><td style=\"padding: 9px 0; font-weight: 600;\">{$system}</td></tr>
           <tr><td style=\"padding: 9px 0; color: #6b7280;\">Weekly Volume</td><td style=\"padding: 9px 0; font-weight: 600;\">{$volume} quotes/enquiries</td></tr>

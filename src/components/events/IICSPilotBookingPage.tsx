@@ -378,8 +378,7 @@ Reserved Slot: Custom Time Requested (To be coordinated)
 Desk Role: ${role || 'N/A'}
 Current Software: ${system || 'N/A'}
 Weekly Quotes: ${volume || 'N/A'}
-Operational Focus: ${pain || 'N/A'}
-Location: Booth Q53, Jio World Convention Centre, Mumbai`,
+Operational Focus: ${pain || 'N/A'}`,
       });
     } catch (err) {
       console.warn('Supabase log:', err);
@@ -463,8 +462,7 @@ Reserved Slot: ${cur.l} at ${selectedSlot} IST
 ${isRescheduling && previousBooking ? `Previous Slot: ${previousBooking.day} at ${previousBooking.slot} IST\n` : ''}Desk Role: ${role}
 Current Software: ${system}
 Weekly Quotes: ${volume}
-Operational Focus: ${pain}
-Location: Booth Q53, Jio World Convention Centre, Mumbai`,
+Operational Focus: ${pain}`,
       });
     } catch (err) {
       console.warn('Supabase log:', err);
@@ -534,7 +532,6 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
       `DTEND;TZID=Asia/Kolkata:${eTime}`,
       `SUMMARY:Docsynecx pilot onboarding (${bookingRef})`,
       'DESCRIPTION:20-minute online onboarding call. Keep one sample RFQ email and one shipping document ready. Call link will be sent by email and WhatsApp.',
-      'LOCATION:Booth Q53, Jio World Convention Centre, BKC, Mumbai',
       'END:VEVENT',
       'END:VCALENDAR',
     ].join('\r\n');
@@ -587,8 +584,7 @@ Attendee: ${name.trim() || prevData.name}
 Company: ${company.trim() || prevData.company}
 Email: ${email.trim() || prevData.email}
 Phone: ${phone.trim() || prevData.phone}
-Released Slot: ${cancelDay} at ${cancelSlot} IST
-Location: Booth Q53, Jio World Convention Centre, Mumbai`,
+Released Slot: ${cancelDay} at ${cancelSlot} IST`,
       });
     } catch (err) {
       console.warn('Supabase cancellation log:', err);
@@ -839,12 +835,12 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
               a freight forwarder's desk, from enquiry to payment.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '18px 28px', marginTop: '30px' }}>
-                <a href="#book" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, fontSize: '20px', padding: '15px 30px' }}>
-                  Claim a pilot slot
-                </a>
-                <a href="#modules" style={{ fontWeight: 600, color: '#1F6B45' }}>
-                  See the four modules
-                </a>
+              <a href="#book" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, fontSize: '20px', padding: '15px 30px' }}>
+                Claim a pilot slot
+              </a>
+              <a href="#modules" style={{ fontWeight: 600, color: '#1F6B45' }}>
+                See the four modules
+              </a>
             </div>
             <p style={{ fontSize: '15px', margin: '16px 0 0' }}>Limited to 25 teams · IICS 2026 bookings only</p>
           </div>
@@ -894,27 +890,27 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
                 <circle cx="580" cy="62" r="18" stroke="var(--color-brand-text, #0d9466)" fill="#FFFFFF" />
                 <path d="M580,80 L580,96" stroke="var(--color-brand-text, #0d9466)" />
               </g>
-                <g fontFamily="Caveat, cursive" fontWeight="700" fill="var(--color-brand-text, #0d9466)" textAnchor="middle">
-                  <text x="580" y="70" fontSize="20">Q53</text>
-                </g>
-                <g transform="translate(36,28) rotate(-6)">
-                  <path
-                    d="M0,24 L24,0 L204,0 L204,78 L24,78 Z"
-                    fill="#FFFFFF"
-                    stroke="#2B2B2B"
-                    strokeWidth="3"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    filter="url(#rough)"
-                  />
-                  <circle cx="26" cy="39" r="5" fill="none" stroke="#2B2B2B" strokeWidth="2" />
-                  <text x="44" y="38" fontFamily="Caveat, cursive" fontWeight="700" fontSize="34" fill="#2B2B2B">
-                    Booth Q53
-                  </text>
-                  <text x="44" y="60" fontFamily="Inter, sans-serif" fontWeight="600" fontSize="13" fill="#2B2B2B">
-                    2–4 Dec · BKC, Mumbai
-                  </text>
-                </g>
+              <g fontFamily="Caveat, cursive" fontWeight="700" fill="var(--color-brand-text, #0d9466)" textAnchor="middle">
+                <text x="580" y="70" fontSize="20">Q53</text>
+              </g>
+              <g transform="translate(36,28) rotate(-6)">
+                <path
+                  d="M0,24 L24,0 L204,0 L204,78 L24,78 Z"
+                  fill="#FFFFFF"
+                  stroke="#2B2B2B"
+                  strokeWidth="3"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  filter="url(#rough)"
+                />
+                <circle cx="26" cy="39" r="5" fill="none" stroke="#2B2B2B" strokeWidth="2" />
+                <text x="44" y="38" fontFamily="Caveat, cursive" fontWeight="700" fontSize="34" fill="#2B2B2B">
+                  Booth Q53
+                </text>
+                <text x="44" y="60" fontFamily="Inter, sans-serif" fontWeight="600" fontSize="13" fill="#2B2B2B">
+                  2–4 Dec · BKC, Mumbai
+                </text>
+              </g>
             </svg>
 
             {/* Circular Stamp Badge */}
@@ -1424,9 +1420,9 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
                     {errors['f-phone'] && <div style={{ color: '#B42318', fontSize: '14px', marginTop: '2px' }}>{errors['f-phone']}</div>}
                   </div>
 
-                    <button type="submit" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, fontSize: '19px', padding: '14px 24px' }}>
-                      Continue
-                    </button>
+                  <button type="submit" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, fontSize: '19px', padding: '14px 24px' }}>
+                    Continue
+                  </button>
                 </form>
               </div>
             )}
@@ -1545,9 +1541,9 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
                     <button type="button" onClick={() => setStep(1)} style={backButtonStyle}>
                       Back
                     </button>
-                      <button type="submit" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, fontSize: '19px', padding: '14px 24px' }}>
-                        Continue to pick a slot
-                      </button>
+                    <button type="submit" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, fontSize: '19px', padding: '14px 24px' }}>
+                      Continue to pick a slot
+                    </button>
                   </div>
                 </form>
               </div>
