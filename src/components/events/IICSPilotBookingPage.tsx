@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { sendEventMeetingEmail, sendIICSPilotBookingEmail } from '@/src/lib/emailjs';
 import { supabase } from '@/src/lib/supabase';
 
@@ -691,6 +692,50 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
         .iics-pilot-btn:not(:disabled):active {
           transform: translateY(1px);
         }
+        .iics-website-link {
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
+          padding: 10px 18px;
+          font-family: inherit;
+          font-size: 14.5px;
+          font-weight: 600;
+          color: #2B2B2B;
+          text-decoration: none;
+          background: #FFFFFF;
+          border: 1.5px solid #2B2B2B;
+          border-radius: 8px;
+          transition: all 0.2s ease;
+          white-space: nowrap;
+          box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+          cursor: pointer;
+        }
+        .iics-website-link:hover {
+          background: #F4FBF7;
+          color: #1F6B45;
+          border-color: #1F6B45;
+          transform: translateY(-1px);
+          box-shadow: 0 3px 8px rgba(31, 107, 69, 0.12);
+        }
+        .iics-website-link:hover svg {
+          transform: translate(1px, -1px);
+        }
+        .iics-website-link svg {
+          transition: transform 0.2s ease;
+        }
+        .iics-website-link:active {
+          transform: translateY(1px);
+        }
+        .iics-website-link:focus-visible {
+          outline: 2px solid #0d9466;
+          outline-offset: 3px;
+        }
+        @media (max-width: 640px) {
+          .iics-website-link {
+            padding: 8px 12px;
+            font-size: 13px;
+          }
+        }
       `}</style>
       {/* Background SVG texture filters */}
       <svg
@@ -734,13 +779,23 @@ Location: Booth Q53, Jio World Convention Centre, Mumbai`,
               />
             </a>
           </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '18px' }}>
-            <span style={{ fontFamily: 'Caveat, cursive', fontWeight: 700, fontSize: '28px', color: '#1F6B45' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '16px 20px' }}>
+            <span style={{ fontFamily: 'Caveat, cursive', fontWeight: 700, fontSize: '28px', color: '#1F6B45', whiteSpace: 'nowrap' }}>
               IICS 2026 · Booth Q53
             </span>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
+              <a
+                href="/logistics-desk/"
+                className="iics-website-link"
+                title="Explore Docsynecx Logistics Desk"
+              >
+                <span>Visit Our Website</span>
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
               <a href="#book" className="iics-pilot-btn" style={{ ...buttonWobbleStyle, padding: '12px 22px' }}>
                 Claim a pilot slot
               </a>
+            </div>
           </div>
         </header>
 
