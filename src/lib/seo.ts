@@ -8,10 +8,8 @@ export { BASE_URL, SEO_PAGES } from './seoData';
 
 const SITE_NAME = 'Docsynecx';
 const PUBLISHER = 'SynecX AI Labs Private Limited';
-// Primary 1376x768 social share card for rich link previews (WhatsApp, LinkedIn, Twitter, Facebook, Slack)
-const OG_IMAGE_CARD = '/navbar-social-card.jpg';
-const OG_IMAGE_CARD_W = 1376;
-const OG_IMAGE_CARD_H = 768;
+// Brand logo used for social link previews
+const OG_IMAGE_CARD = '/Docsynecx-Logo.svg';
 // Brand logo fallback
 const OG_LOGO_SVG = '/Docsynecx-Logo.svg';
 
@@ -378,8 +376,6 @@ export function constructMetadata(
       images: [
         {
           url: `${BASE_URL}${OG_IMAGE_CARD}`,
-          width: OG_IMAGE_CARD_W,
-          height: OG_IMAGE_CARD_H,
           alt: seoTitle,
         },
       ],

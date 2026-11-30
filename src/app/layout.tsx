@@ -51,9 +51,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/Docsynecx-Logo.svg",
-        width: 1200,
-        height: 630,
+        url: "https://docsynecx.com/Docsynecx-Logo.svg",
         alt: "Docsynecx AI Finance & Logistics Automation Platform",
       },
     ],
@@ -63,7 +61,7 @@ export const metadata: Metadata = {
     title: "AI Finance & Logistics Automation Platform - Docsynecx",
     description:
       "Automate finance and freight workflows with Docsynecx. Process supplier invoices, reconcile bank statements, manage freight RFQs and shipment documents with human approval.",
-    images: ["/Docsynecx-Logo.svg"],
+    images: ["https://docsynecx.com/Docsynecx-Logo.svg"],
   },
   robots: {
     index: true,
