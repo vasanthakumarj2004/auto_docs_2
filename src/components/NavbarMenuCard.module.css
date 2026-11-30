@@ -37,7 +37,9 @@
 .links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 12px; align-content: start; }
 .link { display: block; min-width: 0; padding: 12px; border-radius: 9px; transition: background 180ms ease; }
 .link:hover, .link:focus-visible { background: rgb(46 139 87 / 6%); }
+.link[aria-current="page"] { background: rgb(46 139 87 / 8%); }
 .linkTitle { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; font-size: 14px; font-weight: 600; line-height: 1.45; color: var(--menu-ink); }
+.link[aria-current="page"] .linkTitle { color: var(--menu-accent); }
 .linkTitle svg { margin-top: 3px; flex-shrink: 0; color: var(--menu-accent); opacity: 0; transform: translate(-2px, 2px); transition: opacity 180ms ease, transform 180ms ease; }
 .link:hover .linkTitle, .link:focus-visible .linkTitle { color: var(--menu-accent); }
 .link:hover svg, .link:focus-visible svg { opacity: 1; transform: none; }

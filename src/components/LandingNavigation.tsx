@@ -205,6 +205,8 @@ function NavbarMenuCard({
   menu: MegaMenuData;
   onNavigate: () => void;
 }) {
+  const pathname = usePathname() || "/";
+  const currentPath = pathname.replace(/\/+$/, "") || "/";
   const groups: Array<{ label: string; links: MegaOverviewLink[] }> = [
     {
       label: menu.whoLinks
@@ -275,6 +277,11 @@ function NavbarMenuCard({
             <Link prefetch={false} href={item.href}
               key={item.title}
               className={cardStyles.link}
+              aria-current={
+                currentPath === (item.href.replace(/\/+$/, "") || "/")
+                  ? "page"
+                  : undefined
+              }
               onClick={onNavigate}
             >
               <span className={cardStyles.linkTitle}>

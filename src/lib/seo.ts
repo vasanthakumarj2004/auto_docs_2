@@ -96,6 +96,11 @@ const ALIAS_MAP: Record<string, string> = {
   '/finance-desk/accounts-payable': '/finance-desk/accounts-payable/',
   '/finance-desk/accounts-payable/': '/finance-desk/accounts-payable/',
 
+  // Finance integrations
+  'integration-tally': '/finance-desk/integration-tally/',
+  'integration-zoho': '/finance-desk/integration-zoho/',
+  'integration-erp': '/finance-desk/integration-erp/',
+
   // Finance personas
   'business-owners': '/finance-desk/business-owners/',
   '/business-owners': '/finance-desk/business-owners/',

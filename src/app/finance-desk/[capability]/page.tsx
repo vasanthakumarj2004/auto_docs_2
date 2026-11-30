@@ -1,22 +1,23 @@
-import { notFound, redirect } from 'next/navigation';
+import { notFound } from 'next/navigation';
 import { FinancePage } from '@/src/components/finance/FinancePages';
 import { financeCapabilities } from '@/src/content/finance';
 import { financeMetadata } from '@/src/lib/financeMetadata';
+import { constructMetadata } from '@/src/lib/seo';
 
 export const dynamicParams = false;
 
-const integrationRedirects: Record<string, string> = {
-  'integration-tally': '/finance-desk/#integration-tally',
-  'integration-zoho': '/finance-desk/#integration-zoho',
-  'integration-erp': '/finance-desk/#integration-erp',
-};
+const integrationPages = new Set([
+  'integration-tally',
+  'integration-zoho',
+  'integration-erp',
+]);
 
 export function generateStaticParams() {
   const base = financeCapabilities.map(item => ({ capability: item.slug }));
   return [
     ...base,
     { capability: 'invoice-automation' },
-    ...Object.keys(integrationRedirects).map(capability => ({ capability })),
+    ...Array.from(integrationPages, capability => ({ capability })),
   ];
 }
 type Props = { params: Promise<{ capability: string }> };
@@ -31,16 +32,15 @@ function getCapability(capability: string) {
 
 export async function generateMetadata({ params }: Props) {
   const { capability } = await params;
-  return financeMetadata(
-    integrationRedirects[capability] ? 'overview' : getCapability(capability),
-  );
+  if (integrationPages.has(capability)) {
+    return constructMetadata(`/finance-desk/${capability}/`);
+  }
+  return financeMetadata(getCapability(capability));
 }
 
 export default async function FinanceCapabilityPage({ params }: Props) {
   const { capability } = await params;
-  const integrationRedirect = integrationRedirects[capability];
-  if (integrationRedirect) {
-    if (process.env.NODE_ENV === 'development') redirect(integrationRedirect);
+  if (integrationPages.has(capability)) {
     return <FinancePage page="overview" />;
   }
   return <FinancePage page={getCapability(capability)} />;

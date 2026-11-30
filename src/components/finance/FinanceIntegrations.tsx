@@ -1,74 +1,45 @@
 'use client';
 
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
 import { financeIntegrations } from '../../content/finance';
 import base from '../LandingPage.module.css';
 import styles from './FinanceIntegrations.module.css';
 
 export function FinanceIntegrations() {
-  const [selectedKey, setSelectedKey] = useState<string>('tally');
-
-  const normalizeKey = useCallback((hashOrKey: string): string | null => {
-    const clean = hashOrKey.replace(/^[#?]/, '').toLowerCase();
-    if (clean.includes('zoho')) return 'zoho';
-    if (clean.includes('erp')) return 'erp';
-    if (clean.includes('tally')) return 'tally';
-    return null;
-  }, []);
+  const pathname = usePathname() || '/';
+  const router = useRouter();
+  const routeMatch = pathname.match(/\/integration-(tally|zoho|erp)\/?$/i);
+  const routeKey = routeMatch?.[1]?.toLowerCase() ?? null;
+  const [selectedKey, setSelectedKey] = useState<string>(routeKey ?? 'tally');
 
   useEffect(() => {
-    const handleUrlHash = (shouldScroll = false) => {
-      if (typeof window === 'undefined') return;
-      const matched = normalizeKey(window.location.hash);
-      if (matched) {
-        setSelectedKey(matched);
-        if (shouldScroll) {
-          const el = document.getElementById(`integration-${matched}`);
-          if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-          }
-        }
-      }
-    };
+    const legacyFragment = window.location.hash.match(
+      /^#integration-(tally|zoho|erp)$/i,
+    )?.[1]?.toLowerCase();
+    if (legacyFragment) {
+      router.replace(
+        `/finance-desk/integration-${routeKey ?? legacyFragment}`,
+        { scroll: false },
+      );
+      return;
+    }
+    setSelectedKey(routeKey ?? 'tally');
+  }, [routeKey, router]);
 
-    const timer = setTimeout(() => {
-      handleUrlHash(true);
+  useEffect(() => {
+    if (!routeKey) return;
+    const timeoutId = window.setTimeout(() => {
+      document
+        .getElementById(`integration-${routeKey}`)
+        ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }, 100);
-
-    const onHashChange = () => handleUrlHash(true);
-    const onPopState = () => handleUrlHash(true);
-
-    const onDocumentClick = (e: MouseEvent) => {
-      const link = (e.target as HTMLElement).closest('a');
-      if (link && link.hash) {
-        const matched = normalizeKey(link.hash);
-        if (matched) {
-          setSelectedKey(matched);
-          const el = document.getElementById(`integration-${matched}`);
-          if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-          }
-        }
-      }
-    };
-
-    window.addEventListener('hashchange', onHashChange);
-    window.addEventListener('popstate', onPopState);
-    document.addEventListener('click', onDocumentClick);
-
-    return () => {
-      clearTimeout(timer);
-      window.removeEventListener('hashchange', onHashChange);
-      window.removeEventListener('popstate', onPopState);
-      document.removeEventListener('click', onDocumentClick);
-    };
-  }, [normalizeKey]);
+    return () => window.clearTimeout(timeoutId);
+  }, [routeKey]);
 
   const handleSelect = (key: string) => {
     setSelectedKey(key);
-    if (typeof window !== 'undefined') {
-      window.history.replaceState(null, '', `#integration-${key}`);
-    }
+    router.push(`/finance-desk/integration-${key}`, { scroll: false });
   };
 
   return (
