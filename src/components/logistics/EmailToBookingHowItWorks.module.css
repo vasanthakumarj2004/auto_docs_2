@@ -15,7 +15,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "JetBrains Mono", "IBM Plex Mono", monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', "IBM Plex Mono", monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -115,7 +115,7 @@
 }
 
 .stepNumber {
-  font-family: "JetBrains Mono", monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 11px;
   font-weight: 700;
   color: var(--color-brand-text, #0d9466);

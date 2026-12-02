@@ -9,7 +9,7 @@
   isolation: isolate;
   background-color: var(--landing-bg, #fafafa);
   color: var(--landing-ink, #0f172a);
-  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   min-height: 100vh;
@@ -74,7 +74,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -84,7 +84,7 @@
 }
 
 .secHead h2 {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(28px, 3.2vw, 40px);
   font-weight: 750;
   line-height: 1.18;
@@ -136,7 +136,7 @@
 }
 
 .mono {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-variant-numeric: tabular-nums;
 }
 
@@ -237,7 +237,7 @@
 }
 
 .dsLabel {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -248,7 +248,7 @@
 
 .deskSwitch button {
   border: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 13px;
   font-weight: 600;
   padding: 8px 18px;
@@ -566,7 +566,7 @@
 .rowWho {
   grid-column: 1;
   grid-row: 1;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: #0f172a;
@@ -580,7 +580,7 @@
 .rowWhat {
   grid-column: 1;
   grid-row: 2;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.8125rem;
   color: #64748b;
   line-height: 1.35;
@@ -596,7 +596,7 @@
   grid-row: 1 / span 2;
   justify-self: end;
   align-self: center;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -703,7 +703,7 @@
 }
 
 .sampleNote {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -762,7 +762,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -873,7 +873,7 @@
 }
 
 .addonsLabel {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -925,7 +925,7 @@
 }
 
 .upTag {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -991,7 +991,7 @@
 }
 
 .modTop .mono {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1056,7 +1056,7 @@
 .estTabBtn {
   border: 0;
   background: transparent;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-weight: 600;
   font-size: 13px;
   padding: 8px 18px;
@@ -1251,7 +1251,7 @@
 }
 
 .estInput {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 14.5px;
   font-weight: 700;
   color: var(--landing-ink, #0f172a);
@@ -1314,7 +1314,7 @@
 
 .estNum {
   display: block;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 22px;
   font-weight: 800;
   line-height: 1.15;
@@ -1397,7 +1397,7 @@
 }
 
 .baTable thead th {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1406,7 +1406,7 @@
 }
 
 .baTable td {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-variant-numeric: tabular-nums;
   color: var(--landing-muted, #586579);
 }
@@ -1434,7 +1434,7 @@
 }
 
 .baGainNum {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 28px;
   line-height: 1.1;
   font-weight: 800;
@@ -1497,7 +1497,7 @@
 }
 
 .viewCard .mono {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1565,7 +1565,7 @@
   background: var(--color-brand-soft, #e8faf4);
   border: 1px solid var(--color-brand-border, #99ebd1);
   color: var(--color-brand-strong, #15b886);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-weight: 700;
   font-size: 15px;
 }
@@ -1605,7 +1605,7 @@
 
 .faqEyebrow {
   margin: 0 0 18px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   line-height: 1.6;
@@ -1615,7 +1615,7 @@
 }
 
 .faqTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(35px, 3.6vw, 50px);
   font-weight: 700;
   letter-spacing: -0.055em;
@@ -1639,7 +1639,7 @@
 
 .faqDescription {
   margin: 12px 0 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(14.5px, 1.2vw, 16px);
   line-height: 1.6;
   color: var(--landing-muted, #586579);
@@ -1708,7 +1708,7 @@
   cursor: pointer;
   list-style: none;
   padding: 18px 52px 18px 22px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-weight: 700;
   font-size: 15.5px;
   color: var(--landing-ink, #0f172a);
@@ -1730,7 +1730,7 @@
   right: 22px;
   top: 50%;
   transform: translateY(-50%);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 20px;
   color: var(--landing-muted, #64748b);
 }

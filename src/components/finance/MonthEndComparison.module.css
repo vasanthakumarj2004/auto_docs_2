@@ -13,7 +13,7 @@
 .eyebrow {
   display: block;
   margin: 0 0 16px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   line-height: 1.6;
@@ -24,7 +24,7 @@
 
 .headline {
   margin: 0 0 14px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(32px, 3.4vw, 46px);
   font-weight: 800;
   line-height: 1.15;
@@ -42,7 +42,7 @@
 
 .subtitle {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(16px, 1.35vw, 19px);
   line-height: 1.55;
   color: #475569;
@@ -97,7 +97,7 @@
 
 .cardTitle {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(19px, 1.6vw, 22px);
   font-weight: 800;
   line-height: 1.25;
@@ -113,7 +113,7 @@
   background: #f1f5f9;
   border: 1px solid #e2e8f0;
   border-radius: 999px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -129,7 +129,7 @@
   background: transparent;
   border: 1px solid var(--landing-green, #18cb96);
   border-radius: 999px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -163,7 +163,7 @@
 
 /* Left Card (Manual) Typography */
 .stepNumberManual {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -175,7 +175,7 @@
 
 .stepDescription {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 13.5px;
   line-height: 1.55;
   color: #475569;
@@ -198,7 +198,7 @@
 }
 
 .stepNumberAutomated {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -208,7 +208,7 @@
 
 .stepDescriptionAutomated {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 13.5px;
   line-height: 1.55;
   color: #0f172a;
@@ -231,7 +231,7 @@
   margin: 28px 0 0;
   max-width: 760px;
   text-align: left;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 14.5px;
   font-weight: 500;
   line-height: 1.65;

@@ -12,7 +12,7 @@
 
 .eyebrow {
   display: block;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   line-height: 1.6;
@@ -24,7 +24,7 @@
 
 .headline {
   margin: 0 0 16px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(32px, 3.4vw, 46px);
   font-weight: 800;
   line-height: 1.15;
@@ -38,7 +38,7 @@
 
 .intro {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(15px, 1.3vw, 17.5px);
   line-height: 1.6;
   color: #94a3b8;
@@ -76,7 +76,7 @@
 }
 
 .cardTag {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -86,7 +86,7 @@
 
 .cardQuestion {
   margin: 0 0 12px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 18px;
   font-weight: 700;
   line-height: 1.35;
@@ -96,7 +96,7 @@
 
 .cardDescription {
   margin: 0 0 20px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 13.5px;
   line-height: 1.6;
   color: #475569;
@@ -118,7 +118,7 @@
   border-radius: 999px;
   background: #ffffff;
   border: 1px solid #e2e8f0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 11.5px;
   font-weight: 500;
   color: #334155;
@@ -156,7 +156,7 @@
 
 .bottomText {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 14.5px;
   line-height: 1.6;
   color: #475569;
@@ -188,7 +188,7 @@
   background: #ffffff;
   border: 1px solid #cbd5e1;
   color: #0f172a;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;

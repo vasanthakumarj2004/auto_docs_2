@@ -57,7 +57,7 @@
 
 .eyebrow {
   display: block;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   color: var(--color-brand-strong, #15b886) !important;
   font-size: 11px;
   font-weight: 600;
@@ -346,7 +346,7 @@
 
 .stepNumber {
   color: var(--color-brand-text, #0d9466);
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;

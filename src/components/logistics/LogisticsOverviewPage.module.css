@@ -95,7 +95,7 @@
 .eyebrow {
   display: block;
   margin: 0 0 16px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -150,7 +150,7 @@
   gap: 10px;
   margin-top: 26px;
   margin-bottom: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: var(--color-brand-text, #0d9466) !important;
@@ -287,7 +287,7 @@
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(24, 203, 150, 0.35);
   border-radius: 20px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10px;
   font-weight: 600;
   color: var(--color-brand, #18cb96);
@@ -324,7 +324,7 @@
 
 .secHead .eyebrow {
   display: block;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -335,7 +335,7 @@
 
 .secHead .headline {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(30px, 3.2vw, 42px);
   font-weight: 800;
   line-height: 1.15;
@@ -383,7 +383,7 @@
 
 .faqEyebrow {
   margin: 0 0 18px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -392,7 +392,7 @@
 }
 
 .faqTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(35px, 3.6vw, 50px);
   font-weight: 700;
   letter-spacing: -0.055em;
@@ -416,7 +416,7 @@
 
 .faqDescription {
   margin: 12px 0 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(14.5px, 1.2vw, 16px);
   line-height: 1.6;
   color: var(--landing-muted, #586579);

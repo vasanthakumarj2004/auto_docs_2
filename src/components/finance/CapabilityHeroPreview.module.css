@@ -99,7 +99,7 @@
 .approvalFlow li:not(:last-child)::after { content: ''; position: absolute; left: 100%; top: 50%; width: 20px; border-top: 1px dashed #7bb99b; }
 .flowIcon { color: #0b805a; }
 .approvalFlow strong { font-size: 10px; font-weight: 600; }
-.approvalFlow li > span:last-child { color: #759080; font-size: 8px; font-family: 'JetBrains Mono', monospace; }
+.approvalFlow li > span:last-child { color: #759080; font-size: 8px; font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace; }
 .billCard { border: 1px solid #dde7e1; border-radius: 8px; overflow: hidden; }
 .billTitle { display: flex; align-items: center; gap: 9px; padding: 16px 12px; }
 .billIcon { color: #408569; }

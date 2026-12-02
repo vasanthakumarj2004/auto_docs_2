@@ -9,7 +9,7 @@
   flex-direction: column;
   background-color: var(--color-paper, #fafafa);
   color: var(--color-ink, #0f172a);
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   position: relative;
 }
 
@@ -81,7 +81,7 @@
   background: var(--color-brand-soft, #e8faf4);
   border: 1px solid var(--color-brand-border, #99ebd1);
   color: var(--color-brand-strong, #15b886);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -159,7 +159,7 @@
 }
 
 .summary {
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
   font-size: 15px;
   line-height: 1.62;
   color: #475569;
@@ -238,7 +238,7 @@
   height: 42px !important;
   padding: 0 22px !important;
   border-radius: 15px !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif !important;
   font-size: 13px !important;
   font-weight: 600 !important;
   text-decoration: none !important;
@@ -250,7 +250,7 @@
   height: 42px !important;
   padding: 0 20px !important;
   border-radius: 15px !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif !important;
   font-size: 13px !important;
   font-weight: 600 !important;
   text-decoration: none !important;
@@ -373,7 +373,7 @@
 }
 
 .invitationDates {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -504,7 +504,7 @@
 }
 
 .medallionEdition {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 8px;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -532,7 +532,7 @@
 }
 
 .boothStickerLabel {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10.5px;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -619,7 +619,7 @@
 }
 
 .passEyebrow {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -641,7 +641,7 @@
   font-weight: 600;
   padding: 4px 10px;
   color: var(--color-brand-strong, #15b886);
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   cursor: pointer;
   transition: all 160ms ease;
 }
@@ -684,7 +684,7 @@
   min-height: 44px !important;
   padding: 12px 24px !important;
   border-radius: 8px !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif !important;
   font-size: 0.9375rem !important;
   font-weight: 600 !important;
   text-decoration: none !important;
@@ -779,7 +779,7 @@
 }
 
 .mumbaiEditionFooter {
-  font-family: 'Century Gothic', 'Montserrat', 'Inter', 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: 'Century Gothic', 'Montserrat', var(--font-inter), 'Inter', var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 16px;
   font-weight: 300;
   letter-spacing: 0.18em;
@@ -910,7 +910,7 @@
 }
 
 .backOrganizerTitle {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.08em;

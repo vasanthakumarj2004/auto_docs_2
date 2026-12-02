@@ -92,7 +92,7 @@
 .eyebrow {
   display: block;
   margin: 0 0 16px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -234,7 +234,7 @@
   background: var(--color-brand-soft, #f0fdf9);
   border: 1px solid var(--color-brand-border, rgba(24, 203, 150, 0.25));
   color: var(--color-brand-text, #10b981);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -247,7 +247,7 @@
   background: var(--color-brand, #18cb96);
   flex-shrink: 0;
 }
-.badge { display: inline-flex; align-items: center; border: 1px solid var(--landing-green, #18cb96); border-radius: 999px; background: transparent; color: var(--landing-green, #18cb96); font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 700; line-height: 1.5; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; }
+.badge { display: inline-flex; align-items: center; border: 1px solid var(--landing-green, #18cb96); border-radius: 999px; background: transparent; color: var(--landing-green, #18cb96); font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 700; line-height: 1.5; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; }
 .heroBadge { margin-bottom: 22px; }
 
 .heroVisualWrapper {
@@ -401,7 +401,7 @@
 }
 .capabilityGrid > article > a svg { flex-shrink: 0; }
 .cardTop { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; min-height: 24px; margin-bottom: 14px; width: 100%; }
-.cardTop > span:first-child { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; color: var(--landing-green, #18cb96); letter-spacing: .08em; text-transform: uppercase; }
+.cardTop > span:first-child { font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; color: var(--landing-green, #18cb96); letter-spacing: .08em; text-transform: uppercase; }
 .checklist { display: grid; gap: 13px; list-style: none; padding: 0; }
 .checklist li { display: flex; align-items: flex-start; gap: 10px; color: var(--landing-muted); font-size: 13px; line-height: 1.7; }
 .checklist svg { color: var(--color-brand-text); flex-shrink: 0; margin-top: 3px; }
@@ -440,7 +440,7 @@
 .dark h2 > span { color: var(--color-brand-200); }
 .problems { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; }
 .problems article { padding-top: 22px; border-top: 1px solid var(--landing-line); }
-.problems span { color: var(--color-brand-200); font: 12px 'JetBrains Mono', monospace; }
+.problems span { color: var(--color-brand-200); font: 12px var(--font-jetbrains-mono), 'JetBrains Mono', monospace; }
 .problems h3 { font-size: 15px; font-weight: 600; margin-block: 20px 12px; }
 .problems p { color: var(--landing-muted); font-size: 12px; line-height: 1.8; }
 .process { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; list-style: none; padding: 0; }
@@ -517,7 +517,7 @@
 
 .headingDescription {
   margin: 12px 0 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(14.5px, 1.2vw, 16px);
   line-height: 1.6;
   color: var(--landing-muted, #586579);
@@ -531,7 +531,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: var(--color-brand-text, #0d9466) !important;
