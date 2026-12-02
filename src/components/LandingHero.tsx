@@ -11,7 +11,7 @@ import {
   Sparkles,
   Workflow,
 } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import styles from "./LandingHero.module.css";
 
 const workflows = {
@@ -118,46 +118,14 @@ const workflows = {
 
 export function LandingHero() {
   const frameRef = useRef<HTMLDivElement>(null);
-  const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
-    if (typeof window === "undefined") return;
-    const isMobile = window.matchMedia("(max-width: 768px)").matches;
-    if (isMobile) return;
-
-    let triggered = false;
-    const triggerVideo = () => {
-      if (triggered) return;
-      triggered = true;
-      setShouldLoadVideo(true);
-      cleanup();
-    };
-
-    const cleanup = () => {
-      window.removeEventListener("scroll", triggerVideo);
-      window.removeEventListener("pointerdown", triggerVideo);
-      window.removeEventListener("touchstart", triggerVideo);
-      window.removeEventListener("keydown", triggerVideo);
-    };
-
-    window.addEventListener("scroll", triggerVideo, {
-      passive: true,
-      once: true,
-    });
-    window.addEventListener("pointerdown", triggerVideo, {
-      passive: true,
-      once: true,
-    });
-    window.addEventListener("touchstart", triggerVideo, {
-      passive: true,
-      once: true,
-    });
-    window.addEventListener("keydown", triggerVideo, {
-      passive: true,
-      once: true,
-    });
-
-    return cleanup;
+    const video = videoRef.current;
+    if (!video) return;
+    video.defaultMuted = true;
+    video.muted = true;
+    video.play().catch(() => {});
   }, []);
   useEffect(() => {
     const frame = frameRef.current;
@@ -189,17 +157,16 @@ export function LandingHero() {
       {/* Background Video */}
       <div className={styles.videoBackground} aria-hidden="true">
         <video
+          ref={videoRef}
           className={styles.bgVideo}
           autoPlay
           muted
           loop
           playsInline
-          preload="none"
+          preload="auto"
           poster="/videos/main-layout-two-poster.webp"
         >
-          {shouldLoadVideo && (
-            <source src="/videos/main-layout-two.mp4" type="video/mp4" />
-          )}
+          <source src="/videos/main-layout-two.mp4" type="video/mp4" />
         </video>
         <div className={styles.videoOverlay} />
       </div>
