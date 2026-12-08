@@ -292,13 +292,13 @@
 }
 
 .heroTitle {
-  font-size: clamp(38px, 4.2vw, 56px);
+  font-family: var(--font-display, inherit);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
   line-height: 1.12;
-  font-weight: 750;
-  letter-spacing: -0.05em;
-  color: var(--landing-ink, #0f172a);
-  margin: 0;
-  text-wrap: balance;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary, #0f172a);
+  margin: 0 0 20px;
 }
 
 :global([data-theme="dark"]) .heroTitle {
@@ -307,16 +307,21 @@
 
 .heroTitle em,
 .heroTitle span {
-  color: var(--color-brand-text, #18cb96);
+  color: var(--color-brand-text, #0d9466);
   font-style: normal;
 }
 
+:global([data-theme="dark"]) .heroTitle em,
+:global([data-theme="dark"]) .heroTitle span {
+  color: var(--color-brand-text, #18cb96);
+}
+
 .heroSub {
-  font-size: clamp(15.5px, 1.25vw, 17.5px);
-  line-height: 1.62;
-  color: var(--landing-muted, #586579);
-  max-width: 58ch;
-  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  color: var(--text-secondary, #334155);
+  max-width: 620px;
+  margin: 0 0 8px;
 }
 
 :global([data-theme="dark"]) .heroSub {
