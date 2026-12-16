@@ -489,7 +489,7 @@
   width: 26px;
   height: 26px;
   min-width: 26px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   color: #64748b;
@@ -685,7 +685,7 @@
 .eyebrow {
   display: block;
   margin: 0 0 16px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -797,7 +797,7 @@
   border-radius: 15px !important;
   background-color: var(--landing-green, #18cb96) !important;
   color: #ffffff !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 12px !important;
   font-weight: 600 !important;
   text-decoration: none;
@@ -1111,7 +1111,7 @@
 .sectionHeading h2 { font-size: clamp(35px, 3.6vw, 50px); font-weight: 700; letter-spacing: -.055em; line-height: 1.12; text-wrap: pretty; }
 .sectionHeading h2 span { color: var(--color-brand-text); }
 .sectionCopy { max-width: 360px; font-size: 14px; line-height: 1.8; color: var(--landing-muted); }
-.bottomDescription { margin: 28px auto 0; max-width: 580px; text-align: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.65; color: var(--landing-muted, #586579); }
+.bottomDescription { margin: 28px auto 0; max-width: 580px; text-align: center; font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 13.5px; font-weight: 400; line-height: 1.65; color: var(--landing-muted, #586579); }
 .desks {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1525,7 +1525,7 @@
 
 .benefitNumber {
   display: inline-block;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   color: #047857;
@@ -1548,7 +1548,7 @@
   color: var(--landing-muted, #586579);
 }
 
-.number { display: block; margin-bottom: 26px; color: #c2410c; font-family: 'JetBrains Mono', monospace; font-size: 13px; }
+.number { display: block; margin-bottom: 26px; color: #c2410c; font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace; font-size: 13px; }
 .steps h3 { font-size: 16px; font-weight: 600; line-height: 1.5; letter-spacing: -.02em; }
 .steps p { margin-top: 12px; color: var(--landing-muted); font-size: 13px; line-height: 1.8; }
 .industries {
@@ -1668,7 +1668,7 @@
 
 .closingTitle {
   margin: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(34px, 3.8vw, 48px);
   font-weight: 700;
   letter-spacing: -0.04em;
@@ -1680,7 +1680,7 @@
 .closingCopy {
   margin: 18px auto 32px;
   max-width: 580px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(15px, 1.2vw, 16.5px);
   line-height: 1.62;
   color: var(--landing-muted, #586579);
@@ -1711,7 +1711,7 @@
   border-radius: 16px !important;
   background-color: var(--landing-green, #18cb96) !important;
   color: #ffffff !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 14px !important;
   font-weight: 600 !important;
   text-decoration: none;
@@ -1778,7 +1778,7 @@
   border-radius: 15px !important;
   background-color: transparent !important;
   color: var(--landing-green, #18cb96) !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 12px !important;
   font-weight: 600 !important;
   text-decoration: none;
@@ -2004,7 +2004,7 @@
     flex-shrink: 0;
     width: 24px;
     height: 22px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
     font-size: 11px;
     font-weight: 700;
     border-radius: 6px;
@@ -2016,7 +2016,7 @@
 
   .mobileSectionHeading {
     display: block;
-    font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+    font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.12em;

@@ -96,7 +96,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
   line-height: 1.6;
@@ -141,7 +141,7 @@
 }
 
 .laneCode {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 22px;
   font-weight: 800;
   color: #0f172a;
@@ -150,7 +150,7 @@
 }
 
 .laneArrow {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 18px;
   color: var(--color-brand, #18cb96);
 }
@@ -181,7 +181,7 @@
 
 .ratesTable th {
   padding: 0 0 10px 0;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
   letter-spacing: 0.09em;
@@ -222,7 +222,7 @@
 
 .bestBadge {
   display: inline-block;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -237,14 +237,14 @@
 }
 
 .transitCell {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   text-align: center;
   color: #475569;
   font-size: 12.5px;
 }
 
 .buyRateCell {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   text-align: right;
   color: #0f172a;
   font-weight: 700;
@@ -285,7 +285,7 @@
 }
 
 .totalAmount {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 26px;
   font-weight: 800;
   color: #0f172a;
@@ -318,7 +318,7 @@
   background-color: var(--color-brand, #2E8B57) !important;
   border: 1px solid var(--color-brand, #2E8B57) !important;
   color: #ffffff !important;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 12.5px;
   font-weight: 600;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
@@ -343,7 +343,7 @@
   background: #fefefe;
   border: 1px solid #e2e8f0;
   color: #0f172a;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 12.5px;
   font-weight: 600;
   cursor: default;
@@ -366,7 +366,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.14em;

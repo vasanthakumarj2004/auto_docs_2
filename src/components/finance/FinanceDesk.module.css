@@ -16,7 +16,7 @@
 .section { padding-block: 100px; }
 .page h2 { font-size: clamp(30px, 3.1vw, 43px); font-weight: 700; line-height: 1.17; letter-spacing: -.045em; text-wrap: balance; }
 .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--color-brand-strong); font-size: 10px; font-weight: 700; line-height: 1.5; letter-spacing: .13em; margin-bottom: 19px; }
-.micro { font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 500; line-height: 1.5; letter-spacing: .035em; color: var(--finance-muted); }
+.micro { font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace; font-size: 9px; font-weight: 500; line-height: 1.5; letter-spacing: .035em; color: var(--finance-muted); }
 .liveDot { display: inline-block; height: 6px; width: 6px; border-radius: 50%; background: var(--color-brand); flex-shrink: 0; }
 .sectionIntro { color: var(--finance-muted); font-size: 15px; line-height: 1.8; margin-top: 24px; max-width: 520px; }
 .sectionHeading { display: flex; align-items: flex-end; justify-content: space-between; gap: 48px; margin-bottom: 46px; }
@@ -42,7 +42,7 @@
 .heroTrust svg { color: var(--color-brand-strong); }
 .heroVisual { min-height: 490px; position: relative; padding: 40px 25px 46px; border: 1px solid var(--color-brand-border); border-radius: 28px; background: linear-gradient(135deg, var(--color-brand-100), var(--color-brand-soft) 65%, #fff); }
 .visualGrid { position: absolute; inset: 0; border-radius: inherit; background-image: radial-gradient(var(--color-brand-border) .8px, transparent .8px); background-size: 18px 18px; opacity: .6; pointer-events: none; }
-.visualCaption { position: relative; display: flex; align-items: center; gap: 7px; margin: -18px 0 22px; color: var(--color-brand-strong); font: 8px 'JetBrains Mono', monospace; letter-spacing: .035em; }
+.visualCaption { position: relative; display: flex; align-items: center; gap: 7px; margin: -18px 0 22px; color: var(--color-brand-strong); font: 8px var(--font-jetbrains-mono), 'JetBrains Mono', monospace; letter-spacing: .035em; }
 .visualCaption > span:last-child { margin-left: auto; font-size: 7px; color: var(--finance-muted); }
 .heroConsole { position: relative; border: 1px solid #e8dfef; border-radius: 15px; background: #fff; box-shadow: 0 22px 45px -28px #3d215c66, 0 3px 10px #3d215c08; transform: rotate(-1.5deg); overflow: hidden; }
 .heroConsoleBar { display: flex; gap: 9px; align-items: center; padding: 12px 15px; border-bottom: 1px solid var(--finance-line); font-size: 10px; }
@@ -89,7 +89,7 @@
 .challengeLayout { display: grid; grid-template-columns: 1.08fr 1fr; align-items: center; gap: 100px; }
 .problemRows { margin-top: 32px; }
 .problemRows > div { display: flex; gap: 18px; padding: 20px 0; border-top: 1px solid #ffffff14; }
-.problemRows > div > span { padding-top: 3px; color: #b286e7; font: 10px 'JetBrains Mono', monospace; }
+.problemRows > div > span { padding-top: 3px; color: #b286e7; font: 10px var(--font-jetbrains-mono), 'JetBrains Mono', monospace; }
 .problemRows h3 { font-size: 15px; font-weight: 600; line-height: 1.5; }
 .problemRows p { font-size: 12px; color: #bcb2c6; margin-top: 5px; line-height: 1.8; }
 .moduleStack { display: flex; flex-direction: column; gap: 15px; }
@@ -124,7 +124,7 @@
 .tabs > button:hover { background: #ffffff80; color: var(--color-brand-strong); }
 .tabs > button[aria-selected='true'] { color: var(--color-brand-strong); background: #fff; }
 .tabs > button[aria-selected='true']::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 2px; background: var(--color-brand); }
-.tabNumber { font: 9px 'JetBrains Mono', monospace; opacity: .7; }
+.tabNumber { font: 9px var(--font-jetbrains-mono), 'JetBrains Mono', monospace; opacity: .7; }
 .workbenchLayout { display: grid; grid-template-columns: .8fr 1.35fr; gap: 64px; align-items: start; border-radius: 12px; }
 .workbenchCopy { padding-top: 24px; }
 .workbenchCopy .eyebrow { font-size: 9px; }
@@ -203,7 +203,7 @@
 .journal strong, .journal b { font-weight: 600; }
 .auditTrail { margin: 14px 0 0; padding: 0; list-style: none; }
 .auditTrail li { font-size: 10px; padding: 6px 0; display: flex; gap: 14px; }
-.auditTrail span { color: var(--finance-muted); font: 9px 'JetBrains Mono', monospace; padding-top: 3px; }
+.auditTrail span { color: var(--finance-muted); font: 9px var(--font-jetbrains-mono), 'JetBrains Mono', monospace; padding-top: 3px; }
 .capabilityGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #ffffff16; border: 1px solid #ffffff16; border-radius: 16px; overflow: hidden; }
 .capabilityGrid > article { padding: 32px; background: #261835; }
 .capabilityGrid article > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; color: #d4adff; }

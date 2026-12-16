@@ -99,7 +99,7 @@
 .eyebrow {
   display: block;
   margin: 0 0 16px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -230,7 +230,7 @@
   gap: 10px;
   margin-top: 26px;
   margin-bottom: 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 14px;
   font-weight: 600;
   color: var(--color-brand-text, #0d9466) !important;
@@ -545,7 +545,7 @@
 }
 
 .statVal {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 1.25rem;
   font-weight: 700;
   color: #0f172a;
@@ -620,7 +620,7 @@
 }
 
 .heroRowCard .rowWhat {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.75rem;
   color: #64748b;
   letter-spacing: 0.03em;
@@ -674,7 +674,7 @@
 }
 
 .rowWhat {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.75rem;
   color: #64748b;
   white-space: nowrap;
@@ -690,7 +690,7 @@
 
 .sampleNote {
   padding: 12px 20px 14px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10.5px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -712,7 +712,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
   line-height: 1.6;
@@ -791,7 +791,7 @@
 
 .outcomeStatValue {
   display: block;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 1.25rem;
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -817,7 +817,7 @@
 
 .statSource {
   margin-top: 20px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -943,7 +943,7 @@
   margin-top: 1px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 50%;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   color: #94a3b8;
@@ -1110,7 +1110,7 @@
   border-radius: 6px;
   padding: 4px 10px;
   font-size: 0.75rem;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   color: #475569;
 }
 
@@ -1139,7 +1139,7 @@
 
 .fieldLabelDark {
   font-size: 0.6875rem;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   text-transform: uppercase;
   color: #94a3b8;
   letter-spacing: 0.06em;
@@ -1168,7 +1168,7 @@
 .dataTableDark th {
   background: #f8fafc;
   padding: 9px 12px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   text-transform: uppercase;
   color: #94a3b8;
@@ -1239,7 +1239,7 @@
 }
 
 .totalBigDark {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 1.375rem;
   font-weight: 800;
   color: var(--color-brand-strong, #15b886);
@@ -1317,7 +1317,7 @@
 /* Sample data note below panel — clearly visible and centered */
 .howNote {
   margin-top: 16px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -1396,7 +1396,7 @@
 }
 
 .timelineTime {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   color: #64748b;
   font-weight: 500;
@@ -1440,7 +1440,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-weight: 700;
   font-size: 1.125rem;
   color: #0f172a;
@@ -1539,7 +1539,7 @@
   background: #fff7ed;
   color: #c2410c;
   border: 1px solid #fed7aa;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -1563,7 +1563,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 1.15rem;
   font-weight: 700;
   color: #0f172a;
@@ -1596,7 +1596,7 @@
 }
 
 .intelTable th {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -1729,7 +1729,7 @@
 }
 
 .intelMarginValue {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 1.35rem;
   font-weight: 800;
   color: #0f172a;
@@ -1743,7 +1743,7 @@
 .intelSampleFoot {
   padding: 0 20px 14px;
   margin: 0;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1959,7 +1959,7 @@
   display: block;
   margin: 2px 0 6px;
   color: var(--color-brand-strong, #079873);
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -1972,7 +1972,7 @@
 
 .controlCardTitle {
   margin: 0 0 8px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.35;
   font-weight: 700;
@@ -2057,7 +2057,7 @@
 
 .controlStepTop small {
   color: #8a98a9;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -2065,7 +2065,7 @@
 
 .controlStep h3 {
   margin: 0 0 8px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.35;
   font-weight: 700;
@@ -2167,7 +2167,7 @@
 }
 
 .mockTitle {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -2185,7 +2185,7 @@
   gap: 5px;
   padding: 3px 9px;
   border-radius: 9999px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -2359,7 +2359,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 10px;
   font-weight: 700;
   color: #b45309;
@@ -2496,7 +2496,7 @@
 }
 
 .resultStatNum {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: clamp(1.4rem, 2vw, 1.8rem);
   font-weight: 700;
   color: var(--landing-ink, #0f172a);
@@ -2545,7 +2545,7 @@
 
 .faqEyebrow {
   margin: 0 0 18px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -2554,7 +2554,7 @@
 }
 
 .faqTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(35px, 3.6vw, 50px);
   font-weight: 700;
   letter-spacing: -0.055em;
@@ -2578,7 +2578,7 @@
 
 .faqDescription {
   margin: 12px 0 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(14.5px, 1.2vw, 16px);
   line-height: 1.6;
   color: var(--landing-muted, #586579);
@@ -2618,7 +2618,7 @@
   background: #f1f5f9;
   color: #475569;
   border: 1px solid #e2e8f0;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -2679,7 +2679,7 @@
 }
 
 .flowNodeEyebrow {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2692,7 +2692,7 @@
 }
 
 .flowNodeTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 1.05rem;
   font-weight: 700;
   color: #0f172a;
@@ -2772,7 +2772,7 @@
 }
 
 .threeWaysMonoNum {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -2792,7 +2792,7 @@
   background: rgba(24, 203, 150, 0.12);
   color: var(--color-brand-strong, #15b886);
   border: 1px solid rgba(24, 203, 150, 0.3);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -2800,7 +2800,7 @@
 }
 
 .threeWaysTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 1.35rem;
   font-weight: 700;
   color: var(--landing-ink, #0f172a);
@@ -2880,7 +2880,7 @@
 }
 
 .mapTable th {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -3010,7 +3010,7 @@
 }
 
 .setupPhaseMono {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -3019,7 +3019,7 @@
 }
 
 .setupPhaseTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--landing-ink, #0f172a);
@@ -3075,7 +3075,7 @@
 }
 
 .mapTableDark th {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;

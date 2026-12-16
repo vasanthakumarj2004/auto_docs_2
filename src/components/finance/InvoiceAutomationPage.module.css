@@ -18,7 +18,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -29,7 +29,7 @@
 
 .secHead .eyebrow {
   display: block;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -311,7 +311,7 @@
 }
 
 .statusBadge {
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.6875rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -390,7 +390,7 @@
 
 .statVal {
   display: block;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 1.25rem;
   font-weight: 700;
   color: #0f172a;
@@ -453,7 +453,7 @@
 .rowWho {
   grid-column: 1;
   grid-row: 1;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   color: #0f172a;
@@ -467,7 +467,7 @@
 .rowWhat {
   grid-column: 1;
   grid-row: 2;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.8125rem;
   color: #64748b;
   line-height: 1.35;
@@ -483,7 +483,7 @@
   grid-row: 1 / span 2;
   justify-self: end;
   align-self: center;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -558,7 +558,7 @@
 
 .sampleNote {
   padding: 12px 20px 16px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 0.6875rem;
   font-weight: 600;
   letter-spacing: 0.1em;
@@ -583,7 +583,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10.5px;
   font-weight: 600;
   line-height: 1.6;
@@ -646,7 +646,7 @@
 
 .statValue {
   display: block;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-weight: 800;
   font-size: 1.05rem;
   line-height: 1.25;
@@ -908,7 +908,7 @@
 }
 
 .stepPanelDark .statusBadge {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 9.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1154,7 +1154,7 @@
 }
 
 .chipDark {
-  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-family: var(--font-mono, var(--font-jetbrains-mono), 'JetBrains Mono', monospace);
   font-size: 0.71875rem;
   padding: 3px 10px;
   border-radius: 999px;
@@ -1178,7 +1178,7 @@
 }
 
 .howNoteDark {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -1248,7 +1248,7 @@
 
 .faqEyebrow {
   margin: 0 0 18px;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: 10px;
   font-weight: 600;
   line-height: 1.6;
@@ -1258,7 +1258,7 @@
 }
 
 .faqTitle {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(35px, 3.6vw, 50px);
   font-weight: 700;
   letter-spacing: -0.055em;
@@ -1282,7 +1282,7 @@
 
 .faqDescription {
   margin: 12px 0 0;
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(14.5px, 1.2vw, 16px);
   line-height: 1.6;
   color: var(--landing-muted, #586579);
@@ -1358,7 +1358,7 @@
 }
 
 .moreTag {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1374,7 +1374,7 @@
 }
 
 .moreCard h3 {
-  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-family: var(--font-plus-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
   font-size: clamp(20px, 1.8vw, 24px);
   font-weight: 800;
   line-height: 1.25;
@@ -1434,7 +1434,7 @@
 
 .closingEyebrow {
   display: block;
-  font-family: var(--font-mono, 'JetBrains Mono', monospace);
+  font-family: var(--font-mono, var(--font-jetbrains-mono), 'JetBrains Mono', monospace);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.12em;

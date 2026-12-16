@@ -15,7 +15,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', 'IBM Plex Mono', monospace;
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -85,7 +85,7 @@
 }
 
 .stepperHeader {
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -180,7 +180,7 @@
 }
 
 .stepTitle {
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.05em;
@@ -228,7 +228,7 @@
   border-radius: 9999px;
   background-color: #ecfdf5;
   border: 1px solid #a7f3d0;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -311,7 +311,7 @@
 }
 
 .cardHeaderTitle {
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -325,7 +325,7 @@
   gap: 5px;
   padding: 3px 10px;
   border-radius: 9999px;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -382,7 +382,7 @@
   background-color: #ecfdf5;
   border: 1px solid #a7f3d0;
   font-size: 12px;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   color: #047857;
 }
 
@@ -503,7 +503,7 @@
 .rateTable th {
   text-align: left;
   padding: 8px 12px;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
@@ -553,7 +553,7 @@
 .marginVal {
   color: #0f172a;
   font-weight: 700;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
 }
 
 .sliderContainer {
@@ -594,7 +594,7 @@
   font-weight: 800;
   color: #064e3b;
   letter-spacing: -0.02em;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
 }
 
 /* Card Footer */
@@ -605,7 +605,7 @@
   padding: 12px 20px;
   background-color: #f8fafc;
   border-top: 1px solid #e2e8f0;
-  font-family: 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace, ui-monospace, SFMono-Regular;
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
